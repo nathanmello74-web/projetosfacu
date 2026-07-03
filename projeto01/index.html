@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
-    <title>Document</title>
+    <title>Landing Page</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,15 +16,15 @@
         <ul>
         <li><a class="btn" href="#sobre" onclick="mostrarSecao('sobre')"> home </a></li>  
         <li><a class="btn" href="#cursos" onclick="mostrarSecao('cursos')"> cursos </a></li>   <!-- cursos extras -->
-        <li><a class="btn" href="#formacao" onclick="mostrarSecao('formação')"> formação </a></li>       <!-- formação academica -->
-        <li><a class="btn" href="#projetos" onclick="mostrarSecao('projetos')"> projetos </a></li>    <!-- link para github,não a projetos, mas quis deixar intuitivo caso houver  -->
+        <li><a class="btn" href="#formacao" onclick="mostrarSecao('formacao')"> formação </a></li>       <!-- formação academica -->
+        <li><a class="btn" href="#projetos" onclick="mostrarSecao('projetos')"> projetos </a></li>    <!-- projetos ficticios   -->
         <li><a class="btn" href="#contatos" onclick="mostrarSecao('contatos')"> contatos  </a></li>      <!--contatos linkedin,github,instagram-->
         </ul>
     </tread>  
     </nav>
 
     <main>
-      <h2>sobre mim </h2>
+      <h2>sobre mim </h2>                                                                  <!--um pouco sobre minha pessoa-->
       <section id="sobre">
     <p>
     Um jovem com muitos sonhos e uma força de vontade enorme para transformar o mundo. 
@@ -37,7 +37,7 @@
     </p> 
       </section>
 
-      <h3> cursos </h3>
+      <h3> cursos </h3>                                                                   <!--curosos cursando e cursados. -->
       <section id="cursos">
       <p>informática basica:
       <p> HTML5, CSS3, SASS, Bootstrap 5, JS, ES6, PHP,
@@ -46,24 +46,35 @@
       Pacote Office</p>
       </section>
  
-    <h3>formação</h3>
+    <h3>formação</h3>                                                                   <!-- faculdade freguentada -->
     <section id="formacao">
      <p>Análise e Desenvolvimento de Sistemas
      UNICESUMAR (Janeiro 2025 - Junho 2027)</p>
     </section>
-
-    <h3 id="projetos">projetos</h3>
-    <section>
-      <a href="https://github.com/nathanmello74-web "target_blank> github </a>
-      <p><b>Alguns projetos alocados no meu portifolio.</b></p> 
-    </section>
-
-    <h3 id="contatos"> contatos </h3>
-    <section>
-      <a href="https://www.linkedin.com/feed/" target_black> Linkedin </a><br>
-      <a href="https://www.instagram.com/n.medeiros2k20/" target_black>instagram</a>
-    </section>
+    
+  <section id="projetos">
+    <h3>projetos</h3>                                                                 <!--projetos ficticios para portifólio-->
+    <article>
+      <h4>Sistema bancário em C</h4>
+      <p>projeto desenvolvido focado em logica de programaçãoe estrutura de dados.</p>
+      <a href="#" target="_black"> projeto </a>
+    </article>
+    <article>
+      <h4> Sistema de biblioteca </h4> 
+      <a href="#" target="_black">projeto de acervo de livros em uma biblioeca </a>
+    </article>
+  </section>
+    <aside id="contatos">
+      <h3 id="contatos"> contatos </h3>                                                 <!--contatos para network-->
+      <a href="https://www.linkedin.com/feed/" target="_blank"> Linkedin </a><br>
+      <a href="https://www.instagram.com/n.medeiros2k20/" target="_blank">instagram</a>
+      <a href="https://github.com/nathanmello74-web "target="_blank"> github </a>
+    </aside>
   </main> 
+  <footer>
+    <p>contato: nathanmello74@gmail.com | telefone: (24)993136461</p>
+    <p>&copy; 2026 Nathan da Rocha Melo Medeiros. todos os direitos reservados.</p>
+  </footer>
     <script src="script.js"></script>
 </body>
 </html>
